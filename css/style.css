@@ -3,3 +3,59 @@ h4{
     background-color: azure;
     font-size: 80px;
 }
+
+.heading{
+    color: aliceblue;
+    background-color: blue;
+    font-size: 50px;
+}
+.paral{
+    color: brown;
+}
+.heading_bg_color{
+    background-color: blueviolet;
+}
+.heading_font_size{
+font-size: 40px;
+}
+.heading_color{
+    color: bisque;
+}
+.heading_1{
+    color: black;
+}
+.t_transform_upercase{
+    text-transform: uppercase;
+}
+.t_transform_lowercase{
+    text-transform: lowercase;
+}
+.t_transform_capitilize{
+    text-transform: capitalize;
+}
+.t_decor_underline{
+    text-decoration: underline;
+}
+.t_decor_overline{
+text-decoration: overline;
+}
+.t_decor_linethrow{
+text-decoration: line-through;
+}
+.t_decor{
+    text-decoration: overline underline line-through;
+}
+.t_align_r{
+   text-align: right;
+}
+.t_align_l{
+    text-align: left;
+}
+.t_align_c{
+    text-align: center;
+}
+.t_shadow{
+    font-size: 90px;
+    color: rgb(197, 227, 218);
+    text-shadow: 8px 9px 4px coral;
+}
