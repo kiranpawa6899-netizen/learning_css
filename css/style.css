@@ -59,3 +59,57 @@ text-decoration: line-through;
     color: rgb(197, 227, 218);
     text-shadow: 8px 9px 4px coral;
 }
+.word_space{
+    word-spacing: 50px;
+}
+.letter_space{
+    letter-spacing: 20px;
+}
+.t_indent{
+    text-indent: 100px;
+}
+.line_hight{
+    line-height: 25px;
+}
+.f_family1{
+    font-family: cursive;
+}
+.f_family2{
+    font-family: monospace;
+}
+.f_family3{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+.f_weight{
+    font-weight: 900;
+    font-size: 40px;
+    font-style: italic;
+    font-variant: small-caps;
+}
+.b_shadow1{
+    box-shadow: 6px 7px 8px chocolate;
+}
+.b_shadow2{
+    width: 400px;
+    box-shadow: 9px 10px 20px cyan;
+}
+.d_shadow{
+    width: 500px;
+    filter: drop-shadow(5px 6px 7px red);
+}
+.b_property1{
+    /*solid,dotted,dashed,inset,outset,green */
+    border: 25px solid red;
+}
+.b_property2{
+    border: 25px groove green;
+}
+.b_property3{
+   border: 15px solid blue;
+    border-top-color:green ;
+    border-right-color:brown ;
+    border-bottom-color: blueviolet;
+    border-left-color: burlywood;
+     /*border-radius:50% */
+     border-radius: 50px 140px 20px 100px;
+}
