@@ -177,3 +177,35 @@ text-decoration: line-through;
     height: 400px;
 background: conic-gradient(from 90deg, red,yellow,green);
 }
+.flex-items{
+    background-color: blueviolet;
+    padding: 10px;
+    margin: 10px;
+    width: 250px;
+    height: 150px;
+    margin-top: 10px;
+    color: white;
+    font-size: 50px;
+    border: 3px solid red;
+    border-radius: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.flex-container{
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: row;
+    /* space-evenly, space-betwen, space-around */
+    justify-content: center;
+    list-style: none;
+}
+.bg_image_example{
+    background-color:black;
+    background-image: url(../images/toxic.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.bg_imge{
+    color: aqua;
+}
